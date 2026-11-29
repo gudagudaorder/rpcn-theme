@@ -3,6 +3,7 @@ export async function onRequest(context) {
   const clientIP = context.request.headers.get("CF-Connecting-IP");
 
   const blockedIPs = [
+    "117.150.185.83",
     "117.150.164.227",
     "117.150.164.57",
     "117.150.164.3"
