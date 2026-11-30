@@ -48,6 +48,10 @@
     filter: invert(97%) hue-rotate(180deg);
 }
 
+.blackThemeInvert img, img.blackThemeInvert {
+    filter: invert(0.9) hue-rotate(180deg)!important;
+}
+
 .whiteThemeOnly {
     display: none!important;
 }
@@ -60,7 +64,7 @@ body::-webkit-scrollbar, #edit-page-textarea::-webkit-scrollbar, #np-text::-webk
 }
 
 body::-webkit-scrollbar-track, #edit-page-textarea::-webkit-scrollbar-track, #np-text::-webkit-scrollbar-track,
-body::-webkit-scrollbar-corner, #edot-page-textarea::-webkit-scrollbar-corner, #np-text::-webkit-scrollbar-track {
+body::-webkit-scrollbar-corner, #edit-page-textarea::-webkit-scrollbar-corner, #np-text::-webkit-scrollbar-track {
   background: var(--BT-scrollbar-background);
 }
 
