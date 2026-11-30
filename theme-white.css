@@ -51,6 +51,58 @@
 --v49: var(--WT-v49)!important;
 --v50: var(--WT-v50)!important;
 
+/* Open Theme Variables */
+--tv1: var(--WT-tv1)!important;
+--tv2: var(--WT-tv2)!important;
+--tv3: var(--WT-tv3)!important;
+--tv4: var(--WT-tv4)!important;
+--tv5: var(--WT-tv5)!important;
+--tv6: var(--WT-tv6)!important;
+--tv7: var(--WT-tv7)!important;
+--tv8: var(--WT-tv8)!important;
+--tv9: var(--WT-tv9)!important;
+--tv10: var(--WT-tv10)!important;
+--tv11: var(--WT-tv11)!important;
+--tv12: var(--WT-tv12)!important;
+--tv13: var(--WT-tv13)!important;
+--tv14: var(--WT-tv14)!important;
+--tv15: var(--WT-tv15)!important;
+--tv16: var(--WT-tv16)!important;
+--tv17: var(--WT-tv17)!important;
+--tv18: var(--WT-tv18)!important;
+--tv19: var(--WT-tv19)!important;
+--tv20: var(--WT-tv20)!important;
+--tv21: var(--WT-tv21)!important;
+--tv22: var(--WT-tv22)!important;
+--tv23: var(--WT-tv23)!important;
+--tv24: var(--WT-tv24)!important;
+--tv25: var(--WT-tv25)!important;
+--tv26: var(--WT-tv26)!important;
+--tv27: var(--WT-tv27)!important;
+--tv28: var(--WT-tv28)!important;
+--tv29: var(--WT-tv29)!important;
+--tv30: var(--WT-tv30)!important;
+--tv31: var(--WT-tv31)!important;
+--tv32: var(--WT-tv32)!important;
+--tv33: var(--WT-tv33)!important;
+--tv34: var(--WT-tv34)!important;
+--tv35: var(--WT-tv35)!important;
+--tv36: var(--WT-tv36)!important;
+--tv37: var(--WT-tv37)!important;
+--tv38: var(--WT-tv38)!important;
+--tv39: var(--WT-tv39)!important;
+--tv40: var(--WT-tv40)!important;
+--tv41: var(--WT-tv41)!important;
+--tv42: var(--WT-tv42)!important;
+--tv43: var(--WT-tv43)!important;
+--tv44: var(--WT-tv44)!important;
+--tv45: var(--WT-tv45)!important;
+--tv46: var(--WT-tv46)!important;
+--tv47: var(--WT-tv47)!important;
+--tv48: var(--WT-tv48)!important;
+--tv49: var(--WT-tv49)!important;
+--tv50: var(--WT-tv50)!important;
+
 /* PALLET SHEET */
 --element-border-radius: var(--WT-element-border-radius)!important;
     
@@ -164,6 +216,7 @@
 --sidebar-mobile-open-menu-border: var(--WT-sidebar-mobile-open-menu-border)!important;
 --sidebar-mobile-open-menu-background: var(--WT-sidebar-mobile-open-menu-background)!important;
 --sidebar-mobile-background: var(--WT-sidebar-mobile-background)!important;
+--sidebar-crit-corner-color: var(--WT-sidebar-crit-corner-color)!important;
 
 /* Topbar */
 --topbar-text-color: var(--WT-topbar-text-color)!important;
@@ -246,6 +299,7 @@
 --star-rating-background: var(--WT-star-rating-background)!important;
 --star-rating-border: var(--WT-star-rating-border)!important;
 --star-rating-reading-background: var(--WT-star-rating-reading-background)!important;
+--star-rating-decimal-color: var(--WT-star-rating-decimal-color)!important;
 --binary-rating-background: var(--WT-binary-rating-background)!important;
 --binary-rating-border: var(--WT-binary-rating-border)!important;
 --star-rating-filter: var(--WT-star-rating-filter)!important;
@@ -304,7 +358,7 @@
     border: var(--WT-open-themes-hover-border)!important;
 }
 
-#header, #search-top-box-form input[type=submit], #login-status a {
+#header, #search-top-box-form input[type=submit], #top-bar .search-button a, #login-status a {
     color: var(--WT-misc-1)!important;
 }
 
@@ -323,6 +377,10 @@
 }
 
 .whiteThemeInvert img,
+img.whiteThemeInvert,
+.templateBlock img, /* The image on the 404 page and component category template */
+.block404 img,
+.blockalt img,
 .mst-profile img[src*="WhiteHeader.png"], /* Image at the top of MST profiles */
 .site-doc img[src*="site-header-white.png"] /* Image at the top of site docs. */
 {
