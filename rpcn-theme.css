@@ -1324,11 +1324,11 @@ div#container-wrap {
     max-width: 90%;
 }
 
-.templateBlock img {
+.templateBlock img, .block404 img, .blockalt img {
     max-width: 100%;
 }
 
-.templateBlock.special {
+.templateBlock.special, .block404.special, .blockalt.special {
     background: linear-gradient(#222e2e, #171f1f, #222e2e);
 }
 
@@ -3026,14 +3026,13 @@ table.page-history tr td:nth-child(2)  {
 
 /* 复数引用内容加入*/
 .block404, .blockalt {
-    background-color: #0D0F11;
-    border: solid 2px #666666;
+    background-color: var(--template-block-background);
+    border: var(--template-block-border);
     width: 55%;
     margin: 0 auto 2em;
     text-align: center;
     box-shadow: 0 0 0 rgba(0,0,0,.5);
     padding: 0 15px;
-    color: #CCCCCC;
 }
 
 @media (max-width: 479px) {
