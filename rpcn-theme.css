@@ -542,7 +542,7 @@ The code for the sideTabview was adapted from code created by JimmyBoyHaha
 
 li, p {
     line-height: 1.41;
-    word-wrap: break-word;
+    overflow-wrap: break-word;
 }
 
 /* Horizontal Rules */
@@ -1139,7 +1139,7 @@ div#container-wrap {
 
 /* Fix Overflow */
 .page-source, .blockquote, blockquote {
-    word-wrap: break-word;
+    overflow-wrap: break-word;
 }
 
 /* Custom Page Content Classes */
@@ -1377,7 +1377,7 @@ div#container-wrap {
 }
 
 .owindow table.table a {
-    word-break: break-word;
+    overflow-wrap: break-word;
 }
 
 /* Ruby by Nanimono Demonai */
@@ -1501,7 +1501,7 @@ h3, h4, h5, h6, h7 {
     padding: 0 0 0.25em;
     margin: 0 0 0.6em;
     border-bottom: var(--page-title-border);
-    word-wrap: break-word;
+    overflow-wrap: break-word;
     position: relative;
     top: 1px;
 }
@@ -2169,11 +2169,11 @@ span.error-inline em::after {
 }
 
 .head .description {
-    word-wrap: break-word;
+    overflow-wrap: break-word;
 }
 
 .long .content p {
-    word-wrap: break-word;
+    overflow-wrap: break-word;
 }
 
 .forum-group table td {
@@ -2264,7 +2264,7 @@ input#page-tags-input.text {
 
 .head .title {
     color: rgb(181,181,181);
-    word-wrap: break-word;
+    overflow-wrap: break-word;
 }
 
 .head .description {
@@ -3105,4 +3105,15 @@ table.page-history tr td:nth-child(2)  {
 /* 评分模块修复 */
 .page-rate-widget-start {
     width: auto !important;
+}
+
+/* 我一贯不喜欢加额外的空格，这应当由渲染完成 */
+@supports (text-autospace: normal) {
+    #main-content {
+        text-autospace: normal;
+    }
+ 
+    #main-content :is(pre, code, tt, textarea, .code, .keycap, .math-equation, .equation-number, .math-inline, .page-source, #MathJax_Message) {
+        text-autospace: no-autospace;
+    }
 }
